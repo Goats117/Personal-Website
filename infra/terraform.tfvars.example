@@ -1,0 +1,13 @@
+aws_region   = "us-east-1"
+project_name = "nick-faircloth-portfolio"
+environment  = "prod"
+price_class  = "PriceClass_100"
+github_repo  = "Goats117/Personal-Website"
+
+# Optional custom domain (leave empty to use free *.cloudfront.net)
+custom_domain       = ""
+acm_certificate_arn = ""
+
+# Set to false if your AWS account already has a GitHub OIDC provider
+create_oidc_provider       = true
+existing_oidc_provider_arn = ""

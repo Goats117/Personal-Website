@@ -1,0 +1,77 @@
+name: Terraform Determinism & Drift Check
+
+on:
+  pull_request:
+    paths:
+      - "infra/**"
+      - ".github/workflows/terraform-drift.yml"
+  schedule:
+    # Weekly drift check every Monday at 09:00 UTC ($0 on public repos & read-only plan)
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  lint-and-validate:
+    name: Format & Validate (Deterministic)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.10.5"
+
+      - name: Check formatting
+        run: terraform fmt -check -recursive infra
+
+      - name: Validate bootstrap configuration
+        working-directory: infra/bootstrap
+        run: |
+          terraform init -backend=false -lockfile=readonly
+          terraform validate
+
+      - name: Validate main configuration
+        working-directory: infra
+        run: |
+          terraform init -backend=false -lockfile=readonly
+          terraform validate
+
+  drift-detection:
+    name: Detect Infrastructure Drift
+    needs: lint-and-validate
+    if: ${{ vars.TF_STATE_BUCKET != '' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure read-only AWS credentials via OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DRIFT_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'us-east-1' }}
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.10.5"
+
+      - name: Terraform Init (Locked Providers + S3 State)
+        working-directory: infra
+        run: |
+          terraform init -lockfile=readonly \
+            -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}" \
+            -backend-config="key=portfolio/terraform.tfstate" \
+            -backend-config="region=${{ vars.AWS_REGION || 'us-east-1' }}"
+
+      - name: Run Drift Check (exit 0 = clean, exit 2 = drift)
+        working-directory: infra
+        run: terraform plan -detailed-exitcode -lock=false -no-color

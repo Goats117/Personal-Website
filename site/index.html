@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nick Faircloth — Cloud &amp; Infrastructure Engineer</title>
+  <meta name="description" content="Portfolio of Nick Faircloth — AWS Certified Solutions Architect, Cloud &amp; Infrastructure Engineer building with Terraform, AWS, and CI/CD.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark mono">NF</span>
+        <span>Nick Faircloth</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode">
+          <span data-theme-icon aria-hidden="true">☀️</span>
+          <span data-theme-label>Light</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill mono">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Hosted on AWS (S3 + CloudFront OAC) · Managed with Terraform</span>
+        </div>
+
+        <h1>Cloud &amp; Infrastructure Engineer building toward DevOps.</h1>
+        <p class="hero-lead">
+          7+ years designing resilient infrastructure, automating identity and provisioning, and solving complex networking problems—now focused on Infrastructure as Code (Terraform), AWS architecture, and CI/CD automation.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="resume.html">View Resume &amp; PDF</a>
+          <a class="btn btn-secondary" href="#projects">Explore Projects</a>
+          <a class="btn btn-secondary" href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">View IaC Source</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <span class="section-label mono">01 // About &amp; Capabilities</span>
+        <h2 class="section-title">From hands-on systems &amp; networking to Cloud &amp; IaC</h2>
+        <p class="section-subtitle">
+          I thrive on ownership—turning ambiguous infrastructure bottlenecks into documented, automated, and cost-effective systems.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I started in IT immediately after high school, moving quickly from intern to full-time systems work. After joining West Networks as a Support Engineer, I earned my first AWS certification within four months to take on client cloud migrations—eventually leading infrastructure projects and managing the support team.
+            </p>
+            <p>
+              Along the way, I designed cross-region AWS disaster recovery with BGP/VPN routing, automated Entra ID SSO provisioning across business platforms, and built an offline internal AI knowledge base. Today, I’m channeling that production systems background into <strong>Junior DevOps and Cloud Engineering</strong>—building repeatable AWS environments with Terraform and GitHub Actions.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="card">
+              <div class="pillar-icon">
+                <img src="images/aws.svg" alt="AWS logo">
+              </div>
+              <h3>AWS Architecture</h3>
+              <p>AWS Certified Solutions Architect – Associate. Designing private S3/CloudFront delivery, cross-region DR, VPCs, and cost-conscious workloads.</p>
+            </article>
+
+            <article class="card">
+              <div class="pillar-icon">
+                <img src="images/graduation-cap.svg" alt="Terraform and IaC icon">
+              </div>
+              <h3>Terraform &amp; CI/CD</h3>
+              <p>Pursuing HashiCorp Terraform Associate. Using S3 remote state with native locking and keyless GitHub Actions OIDC deployments.</p>
+            </article>
+
+            <article class="card">
+              <div class="pillar-icon">
+                <img src="images/microsoft-azure.svg" alt="Azure and Entra ID logo">
+              </div>
+              <h3>Identity &amp; Automation</h3>
+              <p>Azure &amp; Entra ID administration, group-based SSO/SAML lifecycle automation across M365, Zoho CRM, and ConnectWise.</p>
+            </article>
+
+            <article class="card">
+              <div class="pillar-icon">
+                <img src="images/wifi.svg" alt="Networking icon">
+              </div>
+              <h3>Cloud &amp; Edge Networking</h3>
+              <p>Peplink Certified Engineer. Hands-on BGP termination, encrypted site-to-site VPNs, VLANs, DNS, and multi-site firewalling.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <span class="section-label mono">02 // Featured Work</span>
+        <h2 class="section-title">Infrastructure &amp; Cloud Projects</h2>
+        <p class="section-subtitle">
+          Production client architectures and personal IaC builds focused on reliability, security, and measurable cost savings.
+        </p>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div>
+              <div class="project-header">
+                <h3>IaC Portfolio on AWS (This Site)</h3>
+                <span class="project-meta mono">Portfolio</span>
+              </div>
+              <p>
+                Migrated my personal site to a private S3 origin behind CloudFront (OAC) provisioned with Terraform, S3 remote state locking, and keyless GitHub Actions OIDC—engineered for ~$0/mo operation with every cost cut documented.
+              </p>
+            </div>
+            <div>
+              <div class="tag-list mono">
+                <span class="tag">Terraform</span>
+                <span class="tag">AWS S3 + CloudFront</span>
+                <span class="tag">GitHub OIDC</span>
+                <span class="tag">FinOps</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div>
+              <div class="project-header">
+                <h3>Cross-Region AWS DR &amp; BGP Routing</h3>
+                <span class="project-meta mono">Production</span>
+              </div>
+              <p>
+                Architected cross-region disaster recovery for a client while cutting monthly hosting spend. Enabled Verizon to terminate BGP directly into the AWS VPC so field devices stay connected over private carrier links.
+              </p>
+            </div>
+            <div>
+              <div class="tag-list mono">
+                <span class="tag">AWS VPC</span>
+                <span class="tag">BGP</span>
+                <span class="tag">Site-to-Site VPN</span>
+                <span class="tag">Cost Optimization</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div>
+              <div class="project-header">
+                <h3>Private Cloud VoIP over Encrypted VPN</h3>
+                <span class="project-meta mono">Production</span>
+              </div>
+              <p>
+                Deployed a 3CX VoIP server in AWS tunneled over encrypted VPNs to on-prem routers—securing voice traffic, adding cloud-native backups, and enabling multi-site expansion.
+              </p>
+            </div>
+            <div>
+              <div class="tag-list mono">
+                <span class="tag">AWS EC2</span>
+                <span class="tag">3CX VoIP</span>
+                <span class="tag">IPsec VPN</span>
+                <span class="tag">Cloud Backup</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div>
+              <div class="project-header">
+                <h3>Offline Internal AI Knowledge Base</h3>
+                <span class="project-meta mono">Internal Tooling</span>
+              </div>
+              <p>
+                Built an air-gapped internal AI assistant using NVIDIA ChatRTX indexed against company OneNote and SharePoint documentation—accelerating support triage with zero external data exposure.
+              </p>
+            </div>
+            <div>
+              <div class="tag-list mono">
+                <span class="tag">NVIDIA ChatRTX</span>
+                <span class="tag">Local RAG</span>
+                <span class="tag">SharePoint</span>
+                <span class="tag">Security</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="arch-section">
+      <div class="container">
+        <span class="section-label mono">03 // How This Site Runs</span>
+        <h2 class="section-title">Zero-Compute, Cost-Optimized AWS Delivery</h2>
+        <p class="section-subtitle">
+          Every infrastructure decision on this site balances production security practices against a near-zero monthly AWS bill.
+        </p>
+
+        <div class="arch-flow">
+          <div class="arch-node">
+            <strong class="mono">1. GitHub Actions</strong>
+            <span>Assumes an IAM role via OIDC (no static keys) to plan/apply Terraform and sync static files.</span>
+          </div>
+          <div class="arch-node">
+            <strong class="mono">2. Deterministic IaC</strong>
+            <span>Private S3 + native S3 state locking, committed lockfiles, and weekly read-only drift checks.</span>
+          </div>
+          <div class="arch-node">
+            <strong class="mono">3. CloudFront + OAC</strong>
+            <span>PriceClass_100 edge caching, HTTPS via default cert, and security response headers.</span>
+          </div>
+          <div class="arch-node">
+            <strong class="mono">4. FinOps Cuts</strong>
+            <span>No WAF ($5/mo saved), no Route 53 ($0.50/mo saved), and no unbounded access logs.</span>
+          </div>
+        </div>
+
+        <div class="cost-callout">
+          <p>
+            <strong>Want the full breakdown?</strong> The repository README documents every architecture choice, Terraform bootstrap step, and cost trade-off in detail.
+          </p>
+          <a class="btn btn-secondary" href="https://github.com/Goats117/Personal-Website#readme" target="_blank" rel="noopener noreferrer">Read Architecture &amp; Cost Docs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nick Faircloth · Gainesville, FL · Built with Terraform &amp; AWS</span>
+      <div class="footer-links">
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:nfaircloth99@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

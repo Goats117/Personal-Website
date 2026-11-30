@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Nick Faircloth | Cloud &amp; Infrastructure Engineer</title>
+  <meta name="description" content="1-page Cloud and DevOps Engineer resume for Nick Faircloth — AWS Certified Solutions Architect, Terraform, Networking, and Automation.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark mono">NF</span>
+        <span>Nick Faircloth</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#architecture">Architecture</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode">
+          <span data-theme-icon aria-hidden="true">☀️</span>
+          <span data-theme-label>Light</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="resume-toolbar no-print">
+      <div>
+        <span class="section-label mono">1-Page Resume</span>
+        <h1 class="section-title" style="margin-bottom: 0;">Nick Faircloth</h1>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="assets/Nick-Faircloth-Resume.pdf" download="Nick-Faircloth-Resume.pdf">Download 1-Page PDF</a>
+        <button id="print-resume" class="btn btn-secondary" type="button">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <article class="resume-sheet" aria-label="Resume">
+      <header class="resume-header">
+        <div>
+          <h1>Nick Faircloth</h1>
+          <p class="resume-role">Cloud &amp; Infrastructure Engineer · Junior DevOps</p>
+        </div>
+        <div class="resume-contact">
+          <div>Gainesville, FL</div>
+          <div><a href="mailto:nfaircloth99@gmail.com">nfaircloth99@gmail.com</a></div>
+          <div>
+            <a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">linkedin.com/in/nick-faircloth-84a611163</a>
+            ·
+            <a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">github.com/Goats117</a>
+          </div>
+          <div>Phone &amp; street address available upon request</div>
+        </div>
+      </header>
+
+      <div class="resume-layout">
+        <div>
+          <section class="resume-block">
+            <h2>Summary</h2>
+            <p class="resume-summary">
+              AWS Certified Solutions Architect – Associate with 7+ years of infrastructure, networking, and systems engineering experience across AWS, Azure/Entra ID, and Windows/Linux environments. Proven track record designing cross-region AWS disaster recovery, automating identity provisioning, and leading technical escalations—now focused on Infrastructure as Code (Terraform), CI/CD, and cloud operations.
+            </p>
+          </section>
+
+          <section class="resume-block">
+            <h2>Cloud &amp; DevOps Projects</h2>
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3>IaC Personal Portfolio on AWS (Terraform &amp; GitHub Actions)</h3>
+                <span class="exp-dates mono">github.com/Goats117/Personal-Website</span>
+              </div>
+              <ul class="exp-list">
+                <li>Provisioned private S3 origin + CloudFront (OAC) + security headers with Terraform and S3 native remote state locking (<span class="mono">use_lockfile</span>).</li>
+                <li>Automated deployments via GitHub Actions + AWS OIDC (zero static credentials) and documented FinOps trade-offs for ~$0/mo hosting.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h2>Professional Experience</h2>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3>Spring Water Games LLC | Freelance Software Developer</h3>
+                <span class="exp-dates">July 2025 – Present</span>
+              </div>
+              <ul class="exp-list">
+                <li>Manage software development, automated testing, and 3D asset pipelines for desktop projects using C#, Unity, Unreal Engine 5, and Blender.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3>West Networks | Support Team Manager &amp; Infrastructure Engineer</h3>
+                <span class="exp-dates">March 2020 – June 2025</span>
+              </div>
+              <p class="exp-sub">Support Team Manager (Nov 2024 – Jun 2025) · Support Engineer (Mar 2020 – Nov 2024)</p>
+              <ul class="exp-list">
+                <li>Designed cross-region AWS disaster recovery for a client, cutting monthly hosting costs while enabling Verizon BGP termination directly into the VPC for field device connectivity.</li>
+                <li>Deployed a 3CX VoIP server in AWS over encrypted site-to-site VPNs to on-prem routers, adding cloud backups and multi-site scalability.</li>
+                <li>Automated Entra ID / Azure user lifecycle provisioning so group assignment automatically provisioned SSO access across M365, Zoho CRM, and ConnectWise.</li>
+                <li>Migrated client workloads to Azure/Entra ID and remediated failing Veeam backup jobs to restore RPO/RTO compliance.</li>
+                <li>Built an offline internal AI knowledge base (NVIDIA ChatRTX) indexed on OneNote and SharePoint to speed triage without external data exposure.</li>
+                <li>Served as senior escalation point for TCP/IP, DNS, DHCP, VPN, VLAN, firewall, and Peplink routing issues; managed support team workload and coaching.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3>uBreakiFix | Assistant Manager</h3>
+                <span class="exp-dates">October 2018 – September 2019</span>
+              </div>
+              <ul class="exp-list">
+                <li>Led hardware/software diagnostics and customer-facing technical support across Windows, macOS, Android, and iOS.</li>
+              </ul>
+            </div>
+
+            <div class="exp-item">
+              <div class="exp-top">
+                <h3>Revcontent | IT Specialist</h3>
+                <span class="exp-dates">July 2017 – September 2018</span>
+              </div>
+              <ul class="exp-list">
+                <li>Administered Active Directory, RADIUS, VPN access, Google Workspace, Atlassian, and account provisioning for 200+ distributed personnel.</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+
+        <aside>
+          <section class="resume-block">
+            <h2>Technical Skills</h2>
+            <div class="skill-group">
+              <h3>Cloud &amp; IaC</h3>
+              <p>AWS (S3, CloudFront, VPC, EC2, IAM, Route 53), Terraform, GitHub Actions (OIDC), Azure, Veeam DR</p>
+            </div>
+            <div class="skill-group">
+              <h3>Networking &amp; Security</h3>
+              <p>TCP/IP, BGP, IPsec VPN, DNS, DHCP, VLANs, Firewalls, Peplink, TLS/OAC, 3CX VoIP</p>
+            </div>
+            <div class="skill-group">
+              <h3>Automation &amp; Identity</h3>
+              <p>Entra ID, Active Directory, SSO / SAML, Group-Based Provisioning, Group Policy, MFA</p>
+            </div>
+            <div class="skill-group">
+              <h3>Systems &amp; Code</h3>
+              <p>Windows Server, Hyper-V, RDS, macOS, Linux basics, C#, HTML/CSS/JS</p>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h2>Certifications</h2>
+            <ul class="cert-list">
+              <li>AWS Certified Solutions Architect – Associate</li>
+              <li>HashiCorp Terraform Associate (In Progress)</li>
+              <li>AWS Certified Cloud Practitioner</li>
+              <li>Peplink Certified Engineer</li>
+            </ul>
+          </section>
+
+          <section class="resume-block">
+            <h2>Education</h2>
+            <div class="edu-item">
+              <p><strong>Santa Fe Community College</strong></p>
+              <p>Coursework in Computer Programming, 2020</p>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nick Faircloth · Gainesville, FL · Built with Terraform &amp; AWS</span>
+      <div class="footer-links">
+        <a href="index.html">Portfolio</a>
+        <a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

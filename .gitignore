@@ -1,0 +1,15 @@
+# Terraform local state, cache, and environment-specific files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+infra/backend.hcl
+infra/terraform.tfvars
+
+# OS / Editor
+.DS_Store
+Thumbs.db
