@@ -56,5 +56,61 @@
     if (printBtn) {
       printBtn.addEventListener("click", () => window.print());
     }
+
+    const serviceSelect = document.getElementById("contact-service");
+    const nameInput = document.getElementById("contact-name");
+    document.querySelectorAll("[data-service]").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        const chosen = trigger.getAttribute("data-service");
+        if (serviceSelect && chosen) {
+          serviceSelect.value = chosen;
+        }
+        if (nameInput) {
+          setTimeout(() => nameInput.focus({ preventScroll: true }), 350);
+        }
+      });
+    });
+
+    const contactForm = document.getElementById("contact-form");
+    const contactStatus = document.getElementById("contact-status");
+    const submitBtn = document.getElementById("contact-submit");
+    if (contactForm && contactStatus && submitBtn) {
+      contactForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+        contactStatus.hidden = true;
+        contactStatus.className = "form-status";
+
+        try {
+          const formData = new FormData(contactForm);
+          const payload = Object.fromEntries(formData.entries());
+          const res = await fetch("https://formsubmit.co/ajax/nfaircloth99@gmail.com", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify(payload),
+          });
+
+          if (!res.ok) throw new Error("Request failed");
+
+          contactStatus.textContent = "Thanks! Your inquiry was sent—I'll reply within one business day.";
+          contactStatus.classList.add("success");
+          contactStatus.hidden = false;
+          contactForm.reset();
+        } catch {
+          contactStatus.textContent =
+            "Something went wrong sending the form. Please email nfaircloth99@gmail.com directly.";
+          contactStatus.classList.add("error");
+          contactStatus.hidden = false;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+    }
   });
 })();
