@@ -622,10 +622,90 @@ section {
   margin-bottom: 0.3rem;
 }
 
+/* Services Page */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.35rem;
+  margin-bottom: 1.75rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.service-card.featured {
+  border-color: var(--border-strong);
+  background: linear-gradient(180deg, var(--accent-soft) 0%, var(--bg-elevated) 28%);
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.service-audience {
+  font-size: 0.74rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.price-tag {
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 0.22rem 0.55rem;
+  border-radius: 6px;
+  background: var(--status-soft);
+  color: var(--status);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.service-desc {
+  margin-bottom: 1rem !important;
+}
+
+.service-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.service-list li {
+  margin-bottom: 0.42rem;
+}
+
+.service-list li:last-child {
+  margin-bottom: 0;
+}
+
+.service-footer .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.retainer-callout {
+  margin-top: 0.5rem;
+}
+
+.process-flow {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   .about-grid,
   .projects-grid,
+  .services-grid,
+  .process-flow,
   .resume-layout {
     grid-template-columns: 1fr;
   }

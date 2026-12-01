@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Nick Faircloth | AWS, Terraform &amp; Remote Infrastructure</title>
+  <meta name="description" content="Fixed-scope AWS cost & security cleanups, Terraform/Docker CI/CD pipelines, and remote Tier-3 cloud & networking overflow for startups and MSPs.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark mono">NF</span>
+        <span>Nick Faircloth</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light mode">
+          <span data-theme-icon aria-hidden="true">☀️</span>
+          <span data-theme-label>Light</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="status-pill mono">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for Remote Projects &amp; Monthly Retainers</span>
+        </div>
+
+        <h1>Lean AWS, Terraform &amp; Remote Infrastructure—without the full-time overhead.</h1>
+        <p class="hero-lead">
+          Fixed-scope cloud cleanups, secure CI/CD pipelines, and Tier-3 infrastructure overflow for software startups and remote MSPs. AWS Certified Solutions Architect with 7+ years in production systems and networking.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:nfaircloth99@gmail.com?subject=Free%2015-Min%20AWS%20%2F%20Infrastructure%20Audit">Book a Free 15-Min Audit</a>
+          <a class="btn btn-secondary" href="#packages">View Packages</a>
+          <a class="btn btn-secondary" href="index.html#projects">See Proof of Work</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="container">
+        <span class="section-label mono">01 // Fixed-Scope Packages</span>
+        <h2 class="section-title">Clear deliverables. Transparent pricing.</h2>
+        <p class="section-subtitle">
+          Every engagement includes clean documentation, repeatable Infrastructure as Code where applicable, and zero vendor lock-in.
+        </p>
+
+        <div class="services-grid">
+          <article class="card service-card featured">
+            <div>
+              <div class="service-top">
+                <span class="service-audience mono">Startups &amp; SaaS</span>
+                <span class="price-tag mono">$750–$1,250</span>
+              </div>
+              <h3>AWS Cost &amp; Security Cleanup</h3>
+              <p class="service-desc">
+                Stop leaking cloud budget on idle instances, unnecessary NAT Gateways, and static IAM keys. Usually pays for itself in 1–2 months of AWS savings.
+              </p>
+              <ul class="service-list">
+                <li>Full AWS billing &amp; architecture audit (EC2, ECS, S3, CloudFront, VPC)</li>
+                <li>Eliminate static IAM credentials in favor of keyless GitHub OIDC</li>
+                <li>Lock down public S3 buckets behind CloudFront OAC + security headers</li>
+                <li>Codify critical resources in Terraform with remote state locking</li>
+                <li>3–5 business day turnaround + plain-English handoff report</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <a class="btn btn-primary" href="mailto:nfaircloth99@gmail.com?subject=AWS%20Cost%20%26%20Security%20Cleanup%20Inquiry">Request Cleanup</a>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-audience mono">Dev Teams &amp; Agencies</span>
+                <span class="price-tag mono">$1,250–$2,000</span>
+              </div>
+              <h3>Production CI/CD + Container Stack</h3>
+              <p class="service-desc">
+                Go from manual deploys to a deterministic, hardened AWS container pipeline—without burning your developers' sprint capacity.
+              </p>
+              <ul class="service-list">
+                <li>Dockerized app deployed to AWS ECS Fargate + ECR (Spot-ready)</li>
+                <li>Keyless GitHub Actions OIDC pipeline with SHA-pinned actions</li>
+                <li>Automated Trivy CRITICAL/HIGH vulnerability gates &amp; SBOMs</li>
+                <li>Terraform IaC with weekly read-only drift &amp; hardening checks</li>
+                <li>Full runbook so your team owns and understands every piece</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <a class="btn btn-secondary" href="mailto:nfaircloth99@gmail.com?subject=CI%2FCD%20%26%20ECS%20Fargate%20Setup%20Inquiry">Scope a Pipeline</a>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-audience mono">Remote MSPs (1099)</span>
+                <span class="price-tag mono">$85/hr · $1k/mo</span>
+              </div>
+              <h3>Tier-3 Cloud &amp; Networking Overflow</h3>
+              <p class="service-desc">
+                White-label senior escalation engineering for small MSPs that need AWS, Azure/Entra ID, or edge networking firepower without a full-time hire.
+              </p>
+              <ul class="service-list">
+                <li>AWS/Azure migrations, cross-region DR &amp; Veeam backup remediation</li>
+                <li>Entra ID / M365 group-based SSO &amp; lifecycle provisioning automation</li>
+                <li>Peplink Certified Engineer: BGP, IPsec VPNs, VLANs &amp; multi-site firewalls</li>
+                <li>3CX VoIP deployments in AWS over encrypted site-to-site VPNs</li>
+                <li>Available hourly or as a 12 hr/mo priority retainer block</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <a class="btn btn-secondary" href="mailto:nfaircloth99@gmail.com?subject=MSP%20Tier-3%20Overflow%20Inquiry">Discuss Overflow</a>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div>
+              <div class="service-top">
+                <span class="service-audience mono">Small Businesses &amp; Creators</span>
+                <span class="price-tag mono">$350+ · $75/mo</span>
+              </div>
+              <h3>Managed AWS Static Web Hosting</h3>
+              <p class="service-desc">
+                Fast, ultra-reliable hosting on AWS (S3 + CloudFront + HTTPS) for existing sites or simple static pages—without bloated monthly platform fees.
+              </p>
+              <ul class="service-list">
+                <li>Migrate your existing static/brochure site to private S3 + CloudFront OAC</li>
+                <li>Custom domain, automated ACM TLS/HTTPS &amp; security response headers</li>
+                <li>Zero-downtime GitHub Actions deployments &amp; Terraform-managed infra</li>
+                <li>Ongoing hosting maintenance &amp; minor content updates as needed</li>
+                <li>Hosting &amp; infra focused (super basic pages OK; not full custom design)</li>
+              </ul>
+            </div>
+            <div class="service-footer">
+              <a class="btn btn-secondary" href="mailto:nfaircloth99@gmail.com?subject=Managed%20AWS%20Web%20Hosting%20Inquiry">Host My Site</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="cost-callout retainer-callout">
+          <div>
+            <span class="section-label mono" style="margin-bottom: 0.25rem;">Ongoing Peace of Mind</span>
+            <p>
+              <strong>Cloud Care Plan — $350–$500/mo:</strong> Keep your AWS environment lean and drift-free after handoff. Includes automated weekly Terraform drift &amp; Trivy security audits, monthly AWS cost check-ins, and 2–3 hours/month of priority updates.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="mailto:nfaircloth99@gmail.com?subject=Cloud%20Care%20Plan%20Inquiry">Ask About Care Plan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="arch-section">
+      <div class="container">
+        <span class="section-label mono">02 // How It Works</span>
+        <h2 class="section-title">Fast, low-friction delivery</h2>
+        <p class="section-subtitle">
+          No bloated agency retainers or endless discovery phases. Straight from diagnosis to working, documented infrastructure.
+        </p>
+
+        <div class="arch-flow process-flow">
+          <div class="arch-node">
+            <strong class="mono">1. 15-Min Audit Call</strong>
+            <span>We review your current AWS bill, pipeline, or escalation backlog and confirm if I can deliver clear ROI.</span>
+          </div>
+          <div class="arch-node">
+            <strong class="mono">2. Fixed Scope &amp; Quote</strong>
+            <span>You get a 1-page written scope with exact deliverables, timeline, and flat price—no surprise hours.</span>
+          </div>
+          <div class="arch-node">
+            <strong class="mono">3. Build &amp; Handoff</strong>
+            <span>Everything is delivered via pull requests, Terraform, and clean docs—with optional monthly care afterward.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nick Faircloth · Remote (US / EST) · Built with Terraform &amp; AWS</span>
+      <div class="footer-links">
+        <a href="index.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="resume.html">Resume</a>
+        <a href="https://github.com/Goats117/Personal-Website" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/nick-faircloth-84a611163/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
