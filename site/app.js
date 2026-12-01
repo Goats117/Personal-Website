@@ -86,7 +86,7 @@
         try {
           const formData = new FormData(contactForm);
           const payload = Object.fromEntries(formData.entries());
-          const res = await fetch("https://formsubmit.co/ajax/nfaircloth99@gmail.com", {
+          const res = await fetch("https://api.web3forms.com/submit", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
@@ -94,8 +94,9 @@
             },
             body: JSON.stringify(payload),
           });
+          const data = await res.json();
 
-          if (!res.ok) throw new Error("Request failed");
+          if (!res.ok || !data.success) throw new Error(data.message || "Request failed");
 
           contactStatus.textContent = "Thanks! Your inquiry was sent—I'll reply within one business day.";
           contactStatus.classList.add("success");
